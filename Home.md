@@ -1,172 +1,99 @@
-# my.i45g.com — Application Feature Documentation
+# my.i45g.com
 
-Welcome to the **my.i45g.com** application documentation.
+## Application Feature Documentation
 
-This application provides a unified platform for candidate registration, learning activities, event management, assessments, payments, communication, and administrative operations. It connects candidates with organisations and events through a structured digital workflow.
-
-The documentation explains the main features, navigation paths, user workflows, and administrative functions available in the application.
+> A unified platform for candidate registration, coaching activities, event management, assessments, payments, communication, and administrative operations.
 
 ---
 
-## Introduction
+# Welcome to my.i45g.com
 
-### What is my.i45g.com?
+my.i45g.com is a digital platform designed to manage the complete candidate journey through a single application.
 
-my.i45g.com is a coaching and candidate-management platform designed to support the complete candidate journey.
+The platform connects candidates, organisations, events, sessions, learning resources, assessments, and administrative operations. It provides separate experiences for candidates and authorised administrators, allowing each user type to access the features relevant to their role.
 
-Candidates can:
-
-- Register using their mobile number or event invitation.
-- Complete consent and profile information.
-- Access assigned events and sessions.
-- View learning materials and resources.
-- Complete forms and assessments.
-- Make payments where required.
-- Receive messages and notifications.
-- Participate in live activities and quizzes.
-- Track their progress.
-
-Administrators and authorised staff can manage partners, events, candidates, learning content, forms, payments, communication, and reports through the administration console.
+This documentation provides a complete overview of the application's features, navigation structure, workflows, and management capabilities.
 
 ---
 
-## Purpose of This Documentation
+# 1. About the Application
 
-This documentation is intended to provide a clear understanding of the application's features and workflows.
+## What is my.i45g.com?
 
-It covers:
+my.i45g.com supports the complete process of candidate participation, from initial registration to learning activities and progress tracking.
 
-- Candidate-facing features.
-- Administrative features.
-- Event and partner management.
-- Learning content and library management.
-- Forms and assessments.
-- Payments and coupons.
-- Messaging and notifications.
-- Admission and partner collaboration.
-- Live quiz activities.
-- Calendar and reporting features.
-- System administration functions.
-- Application-level reference information.
+Candidates can register for events, complete their profile, access sessions, view learning content, submit forms and assessments, make payments where required, and receive updates from the application.
 
-The documentation is organised according to the navigation flow of the application so that users can easily find the information relevant to their role.
+Administrators and staff members can manage partners, events, candidates, content, forms, payments, communication, and system activities through the administration console.
+
+The application is designed to bring these activities together in one organised platform.
 
 ---
 
-## User Types
+# 2. Application Objectives
 
-The application supports two primary user experiences.
+The main objectives of the application are to:
 
-### Candidate
-
-Candidates use the main application to register, access events, complete activities, view content, submit forms, and track their progress.
-
-### Administrator and Staff
-
-Administrators and authorised staff use the administration console to manage the platform, partners, events, candidates, content, payments, forms, and operational activities.
-
-Different staff members may have different permissions depending on their assigned role and responsibilities.
-
----
-
-# Application Navigation
-
-## Candidate Navigation
-
-The candidate application provides access to the following areas:
-
-1. Home / Dashboard
-2. Sessions and Events
-3. Library
-4. Forms and Assessments
-5. Payments
-6. Profile
-7. Notifications
-8. Scan
-9. Contact Support
-
-Candidates normally enter the application through registration or sign-in and then continue through the available event and learning workflows.
-
-## Admin Navigation
-
-The administration console provides access to the following areas:
-
-1. Partners
-2. Events
-3. Forms
-4. Library
-5. Coupons
-6. Calendar
-7. Staff
-8. Activity Log
-9. System Status
-10. Backups
-11. System Settings
-
-Administrators can use these sections to configure and monitor application activities.
+- Simplify candidate registration and event participation.
+- Provide a structured workflow for learning and coaching activities.
+- Manage organisations, partners, and their units.
+- Organise events, sessions, and candidate participation.
+- Provide centralised learning content and resources.
+- Support forms, assessments, and feedback collection.
+- Manage payments, coupons, and sponsored participation.
+- Enable communication between administrators and candidates.
+- Support live interactive activities and quizzes.
+- Provide administrative monitoring and reporting capabilities.
 
 ---
 
-# Documentation Structure
+# 3. Platform Overview
 
-The documentation is divided into the following major sections.
+The application consists of two primary areas.
 
-| Section | Description |
-|---|---|
-| Platform Overview | Application purpose, users, roles, and major capabilities |
-| Candidate Features | Registration, consent, home, sessions, profile, forms, and payments |
-| Admin Features | Partners, events, forms, library, coupons, staff, and system administration |
-| Communication | Messages, notifications, and candidate communication workflows |
-| Admission & Collaboration | Candidate admission, partner access, and sponsored participation |
-| Arena | Live quiz and interactive assessment activities |
-| Calendar & Reporting | Event schedules, progress tracking, and operational reports |
-| Reference | Application-level API, data, and troubleshooting information |
+| Area | Primary Users | Main Purpose |
+|---|---|---|
+| Candidate Application | Candidates | Registration, learning, events, forms, payments, and progress |
+| Administration Console | Administrators and Staff | Platform, partner, event, candidate, and operational management |
+
+Both areas are connected through the same application workflow.
 
 ---
 
-# Quick Navigation
+# 4. Candidate Experience
 
-| I want to learn about... | Documentation page |
-|---|---|
-| Candidate registration and sign-in | Candidate – Sign In & Registration |
-| Consent and required notices | Candidate – Consent Gate |
-| Candidate dashboard and sessions | Candidate – Home, Sessions & Events |
-| Candidate profile | Candidate – Profile |
-| Forms and assessments | Candidate – Forms & Assessments |
-| Candidate payments | Candidate – Payments |
-| Partner management | Admin – Partners |
-| Event creation and management | Admin – Events |
-| Forms, Library, Canvas, and Arena | Admin – Forms, Library, Canvas & Arena |
-| Coupons and payment management | Admin – Coupons & Payments |
-| Staff access and invitations | Admin – Staff & Invitations |
-| System administration | Admin – System |
-| Application APIs | API Reference |
-| Application data structure | Data Model Reference |
-| Errors and troubleshooting | Errors & Troubleshooting |
+Candidates access the application to complete their registration and participate in assigned events and activities.
 
----
+## Candidate Journey
 
-# Application Workflow Summary
+The typical candidate journey is:
 
-The typical application workflow is:
-
-1. A candidate accesses the application through a direct link, QR code, or invitation.
-2. The candidate verifies their mobile number and completes registration.
-3. Required consent information is provided.
-4. The candidate completes their profile.
-5. The candidate joins an available event or session.
-6. Learning content, forms, assessments, and other activities become available according to the event configuration.
-7. Payments are completed when required.
-8. Candidates receive notifications and messages related to their activities.
-9. Administrators monitor participation, manage events, review submissions, and generate reports.
-
----
-
-# Related Documentation
-
-- [Platform Overview](Platform-Overview)
-- [Candidate – Sign In & Registration](Candidate-Sign-In-and-Registration)
-- [Candidate – Home, Sessions & Events](Candidate-Home-Sessions-and-Events)
-- [Admin – Partners](Admin-Partners)
-- [Admin – Events](Admin-Events)
-- [Admin – System](Admin-System)
+```text
+Access Application
+       │
+       ▼
+Sign In / Registration
+       │
+       ▼
+Consent Completion
+       │
+       ▼
+Profile Completion
+       │
+       ▼
+Event or Session Access
+       │
+       ▼
+Learning Content
+       │
+       ▼
+Forms / Assessments
+       │
+       ▼
+Payments (if required)
+       │
+       ▼
+Progress Tracking
+       │
+       ▼
+Notifications and Support
