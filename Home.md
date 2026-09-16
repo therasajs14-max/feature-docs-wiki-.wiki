@@ -1,185 +1,172 @@
-# i45G Coaching Platform — Wiki
+# my.i45g.com — Application Feature Documentation
 
-<!-- Replace the line below with the company banner once it is uploaded to the Wiki -->
+Welcome to the **my.i45g.com** application documentation.
 
-<p align="center">
-  <img src="YOUR_COMPANY_BANNER_URL" alt="i45G Coaching Platform" width="100%">
-</p>
+This application provides a unified platform for candidate registration, learning activities, event management, assessments, payments, communication, and administrative operations. It connects candidates with organisations and events through a structured digital workflow.
 
-Welcome to the **i45G Coaching Platform** documentation, **Version 2**.
+The documentation explains the main features, navigation paths, user workflows, and administrative functions available in the application.
 
-## Platform Overview
+---
 
-The i45G Coaching Platform is a candidate acquisition and progression system. Partner organisations — colleges, schools, and SMEs — run sessions, referred to throughout the application as Events.
+## Introduction
 
-Candidates join an event by scanning a QR code or opening an invitation link, provide the required consents, complete their profile, attend the session, complete forms and assessments, and, where a session is priced, pay for their seat.
+### What is my.i45g.com?
 
-Operators administer the entire funnel from a separate admin console.
+my.i45g.com is a coaching and candidate-management platform designed to support the complete candidate journey.
 
-The platform maintains the complete record of this process, including:
+Candidates can:
 
-- Who was invited.
-- Who provided consent.
-- Who attended.
-- Who completed assessments.
-- Who made payments.
-- What information each Partner organisation is permitted to access.
+- Register using their mobile number or event invitation.
+- Complete consent and profile information.
+- Access assigned events and sessions.
+- View learning materials and resources.
+- Complete forms and assessments.
+- Make payments where required.
+- Receive messages and notifications.
+- Participate in live activities and quizzes.
+- Track their progress.
+
+Administrators and authorised staff can manage partners, events, candidates, learning content, forms, payments, communication, and reports through the administration console.
+
+---
 
 ## Purpose of This Documentation
 
-This Wiki documents the application against its source code.
+This documentation is intended to provide a clear understanding of the application's features and workflows.
 
-Every feature page explains, where applicable:
+It covers:
 
-- What the feature is.
-- Why the feature exists.
-- How to access it.
-- The complete step-by-step workflow.
-- Every field and its validation rules.
-- Related API routes.
-- Database models involved.
-- Required environment variables.
-- Expected errors and troubleshooting steps.
+- Candidate-facing features.
+- Administrative features.
+- Event and partner management.
+- Learning content and library management.
+- Forms and assessments.
+- Payments and coupons.
+- Messaging and notifications.
+- Admission and partner collaboration.
+- Live quiz activities.
+- Calendar and reporting features.
+- System administration functions.
+- Application-level reference information.
 
-The source code is the primary source of truth used throughout this documentation. Where something could not be confirmed from the source code, it is marked explicitly rather than described generically.
-
-### Documentation Status
-
-| Status | Meaning |
-|---|---|
-| Implemented | Confirmed in source code and reachable in the application. |
-| Partially implemented | Present but incomplete, or gated so that part of it cannot be used. |
-| Planned | Referenced in source code as intended, but not yet built. |
-| Not implemented | Absent from source code, including anything an older document may have described. |
-| Requires clarification | Behaviour found in source code whose intent is not settled. Listed on Known Limitations. |
-
-## Main User Types
-
-| User Type | Where They Work | Documentation |
-|---|---|---|
-| Candidate | Candidate application at `/app`, usually accessed from a mobile device | Candidate Documentation |
-| Operator (Staff) | Admin console at `/admin`, password-protected | Admin Documentation |
-| Partner-Side User | Declared in the role enum but not implemented as a login today | Roles and Permissions |
-| Developer or Intern | Application codebase | Technical Reference |
-
-## Start Here
-
-If you are new to the platform, read these pages in order:
-
-1. **Platform Overview** — The technology stack, tenancy model, personal data encryption, twelve roles, and eight feature flags.
-2. **Authentication Flow** — How candidates and operators obtain sessions, since most other application behaviour depends on authentication.
-3. **Environment & Credentials** — Application variables, their purpose, missing-variable behaviour, and local environment setup.
-
-For first-time development environment setup, follow:
-
-- Environment & Credentials → Local Setup Workflow.
-- Testing & QA → Seeded Accounts and Sandbox OTP Behaviour.
-
-When investigating a live problem, start with **Errors & Troubleshooting**, which lists application error codes, causes, and fixes.
+The documentation is organised according to the navigation flow of the application so that users can easily find the information relevant to their role.
 
 ---
 
-# Candidate Documentation
+## User Types
 
-The candidate documentation follows the normal journey a candidate experiences in the application.
+The application supports two primary user experiences.
 
-| Page | Contents |
-|---|---|
-| Candidate – Sign In & Registration | Passwordless OTP sign-in, QR and invitation entry, first-time registration, and changing a mobile number or email. |
-| Candidate – Consent Gate | The three consent notices, version handling, and why the gate blocks the rest of the application. |
-| Candidate – Home, Sessions & Events | Dashboard, session list, event details, check-in windows, materials, notifications, and offline behaviour. |
-| Candidate – Profile | The three role segments, Partner selection, identifier rules, and why the identifier is optional. |
-| Candidate – Forms & Assessments | Form player, timing, proctoring, attempt resumption, and entry gates. |
-| Candidate – Payments | Razorpay checkout, coupons, sponsored seats, and payment states. |
+### Candidate
 
----
+Candidates use the main application to register, access events, complete activities, view content, submit forms, and track their progress.
 
-# Admin and Operator Documentation
+### Administrator and Staff
 
-The admin and operator documentation covers administrative operations and staff-facing workflows.
+Administrators and authorised staff use the administration console to manage the platform, partners, events, candidates, content, payments, forms, and operational activities.
 
-| Page | Contents |
-|---|---|
-| Admin – Console Sign-In | Password-then-code sign-in, the half-authenticated state, and first-password bootstrap. |
-| Admin – Partners | Partner records, departments, and archiving. |
-| Admin – Events | Creating sessions, every field and rule, and all nine detail tabs. |
-| Admin – Forms, Library, Canvas & Arena | Form authoring, resource library, Arena question sets, and live sessions. |
-| Admin – Coupons & Payments | Coupons, fee setup, promotions, Need Linking reconciliation queue, and sponsorship. |
-| Admin – Staff & Invitations | Listing operators, inviting them, removing them, and scoped grants. |
-| Admin – System | Feature flags, system status, activity logs, backups, testing tools, and retention. |
+Different staff members may have different permissions depending on their assigned role and responsibilities.
 
 ---
 
-# Technical Reference
+# Application Navigation
 
-The technical reference pages provide detailed implementation and operational information.
+## Candidate Navigation
 
-| Page | Contents |
+The candidate application provides access to the following areas:
+
+1. Home / Dashboard
+2. Sessions and Events
+3. Library
+4. Forms and Assessments
+5. Payments
+6. Profile
+7. Notifications
+8. Scan
+9. Contact Support
+
+Candidates normally enter the application through registration or sign-in and then continue through the available event and learning workflows.
+
+## Admin Navigation
+
+The administration console provides access to the following areas:
+
+1. Partners
+2. Events
+3. Forms
+4. Library
+5. Coupons
+6. Calendar
+7. Staff
+8. Activity Log
+9. System Status
+10. Backups
+11. System Settings
+
+Administrators can use these sections to configure and monitor application activities.
+
+---
+
+# Documentation Structure
+
+The documentation is divided into the following major sections.
+
+| Section | Description |
 |---|---|
-| API Reference | All API routes grouped by area, with the conventions followed by each route. |
-| Data Model Reference | All Prisma models, key fields, relationships, and enums. |
-| Authentication Flow | Both sign-in paths end to end, session handling, and rate limiting. |
-| Roles and Permissions | Permission catalogue and what each of the twelve roles may do. |
-| Environment & Credentials | Configuration contract and boot-time validation. |
-| Errors & Troubleshooting | Every error code, operational symptom, and recommended fix. |
-| Testing & QA | Test suites, guard tests, seeded accounts, and test-mode behaviour. |
-| Known Limitations | Constraints and open questions confirmed in source code. |
-| Planned & Not Implemented | Features intended but absent, so they are not documented as working. |
+| Platform Overview | Application purpose, users, roles, and major capabilities |
+| Candidate Features | Registration, consent, home, sessions, profile, forms, and payments |
+| Admin Features | Partners, events, forms, library, coupons, staff, and system administration |
+| Communication | Messages, notifications, and candidate communication workflows |
+| Admission & Collaboration | Candidate admission, partner access, and sponsored participation |
+| Arena | Live quiz and interactive assessment activities |
+| Calendar & Reporting | Event schedules, progress tracking, and operational reports |
+| Reference | Application-level API, data, and troubleshooting information |
 
 ---
 
 # Quick Navigation
 
-| Question | Page |
+| I want to learn about... | Documentation page |
 |---|---|
-| How does a candidate get into the application? | Candidate – Sign In & Registration |
-| How do I set up a new environment? | Environment & Credentials |
-| How do I create a session and print its QR code? | Admin – Events |
-| How do I run a paid session? | Admin – Coupons & Payments |
-| How do I give a new operator console access? | Admin – Staff & Invitations |
-| Why can an operator not sign in at all? | Admin – Console Sign-In → First Password |
-| Which role is allowed to do this? | Roles and Permissions |
-| What does this error code mean? | Errors & Troubleshooting |
-| How do I turn a feature on or off? | Admin – System → Feature Flags |
-| Is this feature actually built? | Planned & Not Implemented |
+| Candidate registration and sign-in | Candidate – Sign In & Registration |
+| Consent and required notices | Candidate – Consent Gate |
+| Candidate dashboard and sessions | Candidate – Home, Sessions & Events |
+| Candidate profile | Candidate – Profile |
+| Forms and assessments | Candidate – Forms & Assessments |
+| Candidate payments | Candidate – Payments |
+| Partner management | Admin – Partners |
+| Event creation and management | Admin – Events |
+| Forms, Library, Canvas, and Arena | Admin – Forms, Library, Canvas & Arena |
+| Coupons and payment management | Admin – Coupons & Payments |
+| Staff access and invitations | Admin – Staff & Invitations |
+| System administration | Admin – System |
+| Application APIs | API Reference |
+| Application data structure | Data Model Reference |
+| Errors and troubleshooting | Errors & Troubleshooting |
 
 ---
 
-# Terminology
+# Application Workflow Summary
 
-The following terminology is used consistently across the Wiki and application.
+The typical application workflow is:
 
-| Term | Meaning | Do Not Use |
-|---|---|---|
-| Partner | A college, school, or SME the organisation works with. | Institution |
-| Candidate | A person in the coaching funnel. | Student, Participant, User |
-| Department | A unit within a Partner. | OrganizationalUnit |
-| Event | One session conducted by a Partner. | Camp, Batch |
-| Organization | The i45G tenant itself and nothing else. | — |
-| Operator | A member of staff using the admin console. | Admin User |
-
-Some database columns retain earlier names, such as:
-
-- `institution_id`
-- `organizational_unit_id`
-- `student_person_id`
-
-These are live database column names and must not be renamed in documentation.
+1. A candidate accesses the application through a direct link, QR code, or invitation.
+2. The candidate verifies their mobile number and completes registration.
+3. Required consent information is provided.
+4. The candidate completes their profile.
+5. The candidate joins an available event or session.
+6. Learning content, forms, assessments, and other activities become available according to the event configuration.
+7. Payments are completed when required.
+8. Candidates receive notifications and messages related to their activities.
+9. Administrators monitor participation, manage events, review submissions, and generate reports.
 
 ---
 
-# Security Rule for Every Page
+# Related Documentation
 
-Never place a real credential in this Wiki.
-
-Document only:
-
-- The variable name.
-- Its purpose.
-- Whether it is required.
-- A safe placeholder.
-
-Example:
-
-```env
-RAZORPAY_KEY_ID=<YOUR_RAZORPAY_KEY_ID>
+- [Platform Overview](Platform-Overview)
+- [Candidate – Sign In & Registration](Candidate-Sign-In-and-Registration)
+- [Candidate – Home, Sessions & Events](Candidate-Home-Sessions-and-Events)
+- [Admin – Partners](Admin-Partners)
+- [Admin – Events](Admin-Events)
+- [Admin – System](Admin-System)
