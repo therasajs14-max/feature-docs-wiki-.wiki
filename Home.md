@@ -35,7 +35,7 @@ Maintains a common experience and clear platform rules.
 ***
 
 >
-> This Wiki is the central documentation space for understanding the i45G Application, its purpose, structure, and how the platform works as a whole.
+> This central documentation for understanding the i45G Application, its purpose, structure, and how the platform works as a whole.
 
 
 
