@@ -1,5 +1,3 @@
-# Platform Overview
-
 ## Overview
 
 my.i45g.com is a coaching and candidate-management platform that supports the complete candidate journey through a structured digital workflow.
