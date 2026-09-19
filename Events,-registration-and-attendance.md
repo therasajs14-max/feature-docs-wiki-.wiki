@@ -1,5 +1,3 @@
-# Events, Registration and Attendance
-
 The **Event** is the core unit of participation in the platform. It represents a session attended by a Candidate, with payments, forms, Arena, attendance, and progression connected to it.
 
 ## Event Creation
@@ -13,20 +11,7 @@ Before a Candidate can enter an event, the platform checks:
 1. Whether the event is currently available.
 2. Whether the Candidate is eligible for admission.
 
-Cancelled and merged events are not available for new entry.
-
-Registration and check-in have separate time windows. Check-in can remain available for a configurable grace period after the session ends.
-
-## Event Entry
-
-Before a Candidate can enter an event, the platform checks:
-
-1. Whether the event is currently available.
-2. Whether the Candidate is eligible for admission.
-
-Cancelled and merged events are not available for new entry.
-
-Registration and check-in have separate time windows. Check-in can remain available for a configurable grace period after the session ends.
+Cancelled and merged events are not available for new entry.Registration and check-in have separate time windows. Check-in can remain available for a configurable grace period after the session ends.
 
 ## Registration Methods
 
