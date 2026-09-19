@@ -1,5 +1,3 @@
-# Identity, Access and Consent
-
 This feature covers how a person signs in, what they are allowed to access, which organization they belong to, and what consent is required before using protected areas of the platform.
 
 ## Signing in
