@@ -2,7 +2,7 @@ The **Event** is the core unit of participation in the platform. It represents a
 
 ## Event Creation
 
-An Event is created by the host based on the session or activity being conducted. The host provides the event details, including the event name and other required information. The event name is not restricted to a fixed list. It can be defined by the host according to the purpose of the event. The Event then becomes the central point for related activities such as registration, attendance, forms, payments, Arena, and progression.
+An Event is created by the host for a specific session or activity. The host enters the event name and required details based on the purpose of the session. The event name is not limited to a predefined list, so the host can define it as needed.Once created, the Event becomesthe central point for the session. Registration, attendance, forms, payments,  sponsorships, Arena activities, and progression can all be connected to the same Event.
 
 ## Event Entry
 
@@ -11,7 +11,7 @@ Before a Candidate can enter an event, the platform checks:
 1. Whether the event is currently available.
 2. Whether the Candidate is eligible for admission.
 
-Cancelled and merged events are not available for new entry.Registration and check-in have separate time windows. Check-in can remain available for a configurable grace period after the session ends.
+Cancelled and merged events are not available for new entry. Registration and check-in have separate time windows. Check-in can remain available for a configurable grace period after the session ends.
 
 ## Registration Methods
 
@@ -45,25 +45,17 @@ Selection matching can use:
 - Mobile number
 - Unique identifier
 
-A Candidate can therefore be selected even before registering on the platform.
-
-When admission is refused, the attempt is also recorded so operators can see who was denied and the reason.
+A Candidate can therefore be selected even before registering on the platform.When admission is refused, the attempt is also recorded so operators can see who was denied and the reason.
 
 ## Attendance and Check-In
 
-Attendance is recorded when the Candidate checks in.
-
-Self check-in can also register the Candidate automatically if they are not already registered.
-
-The check-in window has a configurable grace period, allowing late arrivals to still be recorded.
+Attendance is recorded when the Candidate checks in.Self check-in can also register the Candidate automatically if they are not already registered.The check-in window has a configurable grace period, allowing late arrivals to still be recorded.
 
 > **Important:** Registration can close before the check-in window completely closes.
 
 ## Under-18 Participation
 
-For Candidates under 18, event participation requires an active event-level authorisation in addition to the Partner's permission.
-
-These authorisations are retained as historical records so the platform can identify what authorisation existed when the Candidate was admitted.
+For Candidates under 18, event participation requires active event-level authorization in addition to the Partner's permission. These authorizations are retained as historical records so the platform can identify the authorization that was in place when the Candidate was admitted.
 
 ## Event Merging
 
@@ -80,9 +72,7 @@ A **merged event is not the same as a cancelled event**. The merged event remain
 
 ## Event Readiness
 
-Event readiness is calculated from the event's current state rather than maintained manually.
-
-This keeps the readiness information aligned with the actual event data and prevents outdated status information.
+Event readiness is calculated from the event's current state rather than maintained manually.This keeps the readiness information aligned with the actual event data and prevents outdated status information.
 
 ## Important Edge Cases
 
